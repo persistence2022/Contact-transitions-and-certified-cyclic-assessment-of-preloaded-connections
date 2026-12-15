@@ -1,0 +1,860 @@
+{
+  "input_files": [
+    "../Code_and_Data/models/engineering/models/contact/engineering_protocol.json",
+    "../Code_and_Data/reference_data/engineering/contact/results/ablation_metrics.csv",
+    "../Code_and_Data/reference_data/engineering/contact/results/finite_element_operators.mat",
+    "../Code_and_Data/reference_data/engineering/contact/results/history_biased_cycle_129.mat",
+    "../Code_and_Data/reference_data/engineering/contact/results/history_harmonic_mixture_129.mat",
+    "../Code_and_Data/reference_data/engineering/contact/results/history_phase_coupled_129.mat",
+    "../Code_and_Data/reference_data/engineering/contact/results/mesh_controller_retention.csv",
+    "../Code_and_Data/reference_data/engineering/contact/results/mesh_material_demands.csv",
+    "../Code_and_Data/reference_data/engineering/contact/results/policy_biased_cycle_129_2_goal.json",
+    "../Code_and_Data/reference_data/engineering/contact/results/policy_harmonic_mixture_129_2_goal.json",
+    "../Code_and_Data/reference_data/engineering/contact/results/policy_metrics.csv",
+    "../Code_and_Data/reference_data/engineering/contact/results/policy_phase_coupled_129_2_goal.json",
+    "../Code_and_Data/reference_data/engineering/contact/results/setup_costs.json",
+    "../Code_and_Data/reference_data/engineering/contact/results/stopping_mechanism.csv",
+    "../Code_and_Data/reference_data/engineering/contact/results/timing_metrics.csv",
+    "data/certificate/dominance_data.json",
+    "data/certificate/local_interval_example.json",
+    "data/continuum/extension_figure_captions.json",
+    "data/continuum/results/computational_costs.csv",
+    "data/continuum/results/continuum_summary.json",
+    "data/continuum/results/control_comparison.json",
+    "data/continuum/results/control_plot_data.json",
+    "data/continuum/results/formal_h1_n65_control_state_metrics.csv",
+    "data/continuum/results/formal_h1_n65_material_metrics.csv",
+    "data/continuum/results/formal_h1_n65_midplane_identity_history.csv",
+    "data/continuum/results/formal_h1_n65_midplane_material_demand.csv",
+    "data/continuum/results/formal_h1_n65_midplane_response.npz",
+    "data/continuum/results/formal_h1_n65_prefix_identity.csv",
+    "data/continuum/results/formal_h1_n65_state_metrics.csv",
+    "data/continuum/results/formal_h1_n65_surface_identity_history.csv",
+    "data/continuum/results/formal_h1_n65_surface_material_demand.csv",
+    "data/continuum/results/formal_h1_n65_surface_response.npz",
+    "data/continuum/results/formal_h1_n65_z4_histories.npz",
+    "data/continuum/results/formal_h1_n65_z8_histories.npz",
+    "data/continuum/results/formal_h2_n129_control_state_metrics.csv",
+    "data/continuum/results/formal_h2_n129_material_metrics.csv",
+    "data/continuum/results/formal_h2_n129_midplane_identity_history.csv",
+    "data/continuum/results/formal_h2_n129_midplane_material_demand.csv",
+    "data/continuum/results/formal_h2_n129_midplane_response.npz",
+    "data/continuum/results/formal_h2_n129_prefix_identity.csv",
+    "data/continuum/results/formal_h2_n129_state_metrics.csv",
+    "data/continuum/results/formal_h2_n129_surface_identity_history.csv",
+    "data/continuum/results/formal_h2_n129_surface_material_demand.csv",
+    "data/continuum/results/formal_h2_n129_surface_response.npz",
+    "data/continuum/results/formal_h2_n129_z4_histories.npz",
+    "data/continuum/results/formal_h2_n129_z8_histories.npz",
+    "data/continuum/results/formal_h2_n65_control_state_metrics.csv",
+    "data/continuum/results/formal_h2_n65_material_metrics.csv",
+    "data/continuum/results/formal_h2_n65_midplane_identity_history.csv",
+    "data/continuum/results/formal_h2_n65_midplane_material_demand.csv",
+    "data/continuum/results/formal_h2_n65_midplane_response.npz",
+    "data/continuum/results/formal_h2_n65_prefix_identity.csv",
+    "data/continuum/results/formal_h2_n65_state_metrics.csv",
+    "data/continuum/results/formal_h2_n65_surface_identity_history.csv",
+    "data/continuum/results/formal_h2_n65_surface_material_demand.csv",
+    "data/continuum/results/formal_h2_n65_surface_response.npz",
+    "data/continuum/results/formal_h2_n65_z4_histories.npz",
+    "data/continuum/results/formal_h2_n65_z8_histories.npz",
+    "data/continuum/results/formal_h4_n65_control_state_metrics.csv",
+    "data/continuum/results/formal_h4_n65_identity_history.csv",
+    "data/continuum/results/formal_h4_n65_material_demand.csv",
+    "data/continuum/results/formal_h4_n65_material_metrics.csv",
+    "data/continuum/results/formal_h4_n65_midplane_identity_history.csv",
+    "data/continuum/results/formal_h4_n65_midplane_material_demand.csv",
+    "data/continuum/results/formal_h4_n65_midplane_response.npz",
+    "data/continuum/results/formal_h4_n65_prefix_identity.csv",
+    "data/continuum/results/formal_h4_n65_state_metrics.csv",
+    "data/continuum/results/formal_h4_n65_surface_identity_history.csv",
+    "data/continuum/results/formal_h4_n65_surface_material_demand.csv",
+    "data/continuum/results/formal_h4_n65_surface_response.npz",
+    "data/continuum/results/formal_h4_n65_z4_histories.npz",
+    "data/continuum/results/formal_h4_n65_z8_histories.npz",
+    "data/continuum/results/formal_h4d3_n65_control_state_metrics.csv",
+    "data/continuum/results/formal_h4d3_n65_material_metrics.csv",
+    "data/continuum/results/formal_h4d3_n65_midplane_identity_history.csv",
+    "data/continuum/results/formal_h4d3_n65_midplane_material_demand.csv",
+    "data/continuum/results/formal_h4d3_n65_midplane_response.npz",
+    "data/continuum/results/formal_h4d3_n65_prefix_identity.csv",
+    "data/continuum/results/formal_h4d3_n65_state_metrics.csv",
+    "data/continuum/results/formal_h4d3_n65_surface_identity_history.csv",
+    "data/continuum/results/formal_h4d3_n65_surface_material_demand.csv",
+    "data/continuum/results/formal_h4d3_n65_surface_response.npz",
+    "data/continuum/results/formal_h4d3_n65_z4_histories.npz",
+    "data/continuum/results/formal_h4d3_n65_z8_histories.npz",
+    "data/continuum/results/geometry_plot_data.json",
+    "data/continuum/results/mesh_refinement_comparisons.csv",
+    "data/continuum/results/mesh_refinement_plot_data.json",
+    "data/continuum/results/mesh_refinement_summary.json",
+    "data/continuum/results/nosep_h1_n65_control_state_metrics.csv",
+    "data/continuum/results/nosep_h1_n65_material_metrics.csv",
+    "data/continuum/results/nosep_h1_n65_prefix_identity.csv",
+    "data/continuum/results/nosep_h1_n65_z4_histories.npz",
+    "data/continuum/results/nosep_h1_n65_z8_histories.npz",
+    "data/continuum/results/nosep_h2_n65_control_state_metrics.csv",
+    "data/continuum/results/nosep_h2_n65_material_metrics.csv",
+    "data/continuum/results/nosep_h2_n65_prefix_identity.csv",
+    "data/continuum/results/nosep_h2_n65_z4_histories.npz",
+    "data/continuum/results/nosep_h2_n65_z8_histories.npz",
+    "data/continuum/results/nosep_h4d3_n65_control_state_metrics.csv",
+    "data/continuum/results/nosep_h4d3_n65_material_metrics.csv",
+    "data/continuum/results/nosep_h4d3_n65_prefix_identity.csv",
+    "data/continuum/results/nosep_h4d3_n65_z4_histories.npz",
+    "data/continuum/results/nosep_h4d3_n65_z8_histories.npz",
+    "data/continuum/results/thickness_analysis.json",
+    "data/continuum/results/thickness_common_site_demand.csv",
+    "data/continuum/results/thickness_plot_data.json",
+    "data/continuum/runs/formal_h1_n65/bolt_section_force.csv",
+    "data/continuum/runs/formal_h1_n65/bridge.inp",
+    "data/continuum/runs/formal_h1_n65/contact_field.csv",
+    "data/continuum/runs/formal_h1_n65/energy.json",
+    "data/continuum/runs/formal_h1_n65/fixed_material_stress.csv",
+    "data/continuum/runs/formal_h1_n65/model_manifest.json",
+    "data/continuum/runs/formal_h1_n65/odb_inventory.json",
+    "data/continuum/runs/formal_h1_n65/path.csv",
+    "data/continuum/runs/formal_h1_n65/response_summary.json",
+    "data/continuum/runs/formal_h2_n129/bolt_section_force.csv",
+    "data/continuum/runs/formal_h2_n129/bridge.inp",
+    "data/continuum/runs/formal_h2_n129/contact_field.csv",
+    "data/continuum/runs/formal_h2_n129/energy.json",
+    "data/continuum/runs/formal_h2_n129/fixed_material_stress.csv",
+    "data/continuum/runs/formal_h2_n129/model_manifest.json",
+    "data/continuum/runs/formal_h2_n129/response_summary.json",
+    "data/continuum/runs/formal_h2_n65/bolt_section_force.csv",
+    "data/continuum/runs/formal_h2_n65/bridge.inp",
+    "data/continuum/runs/formal_h2_n65/contact_field.csv",
+    "data/continuum/runs/formal_h2_n65/energy.json",
+    "data/continuum/runs/formal_h2_n65/fixed_material_stress.csv",
+    "data/continuum/runs/formal_h2_n65/model_manifest.json",
+    "data/continuum/runs/formal_h2_n65/response_summary.json",
+    "data/continuum/runs/formal_h4_n65/bolt_section_force.csv",
+    "data/continuum/runs/formal_h4_n65/bridge.inp",
+    "data/continuum/runs/formal_h4_n65/contact_field.csv",
+    "data/continuum/runs/formal_h4_n65/energy.json",
+    "data/continuum/runs/formal_h4_n65/fixed_material_stress.csv",
+    "data/continuum/runs/formal_h4_n65/model_manifest.json",
+    "data/continuum/runs/formal_h4_n65/response_summary.json",
+    "data/continuum/runs/formal_h4d3_n65/bolt_section_force.csv",
+    "data/continuum/runs/formal_h4d3_n65/bridge.inp",
+    "data/continuum/runs/formal_h4d3_n65/contact_field.csv",
+    "data/continuum/runs/formal_h4d3_n65/energy.json",
+    "data/continuum/runs/formal_h4d3_n65/fixed_material_stress.csv",
+    "data/continuum/runs/formal_h4d3_n65/model_manifest.json",
+    "data/continuum/runs/formal_h4d3_n65/response_summary.json",
+    "data/continuum/runs/nosep_h1_n65/bolt_section_force.csv",
+    "data/continuum/runs/nosep_h1_n65/bridge.inp",
+    "data/continuum/runs/nosep_h1_n65/contact_field.csv",
+    "data/continuum/runs/nosep_h1_n65/energy.json",
+    "data/continuum/runs/nosep_h1_n65/fixed_material_stress.csv",
+    "data/continuum/runs/nosep_h1_n65/model_manifest.json",
+    "data/continuum/runs/nosep_h1_n65/odb_inventory.json",
+    "data/continuum/runs/nosep_h1_n65/path.csv",
+    "data/continuum/runs/nosep_h1_n65/response_summary.json",
+    "data/continuum/runs/nosep_h2_n65/bolt_section_force.csv",
+    "data/continuum/runs/nosep_h2_n65/bridge.inp",
+    "data/continuum/runs/nosep_h2_n65/contact_field.csv",
+    "data/continuum/runs/nosep_h2_n65/energy.json",
+    "data/continuum/runs/nosep_h2_n65/fixed_material_stress.csv",
+    "data/continuum/runs/nosep_h2_n65/model_manifest.json",
+    "data/continuum/runs/nosep_h2_n65/path.csv",
+    "data/continuum/runs/nosep_h2_n65/response_summary.json",
+    "data/continuum/runs/nosep_h4d3_n65/bolt_section_force.csv",
+    "data/continuum/runs/nosep_h4d3_n65/bridge.inp",
+    "data/continuum/runs/nosep_h4d3_n65/contact_field.csv",
+    "data/continuum/runs/nosep_h4d3_n65/energy.json",
+    "data/continuum/runs/nosep_h4d3_n65/fixed_material_stress.csv",
+    "data/continuum/runs/nosep_h4d3_n65/model_manifest.json",
+    "data/continuum/runs/nosep_h4d3_n65/path.csv",
+    "data/continuum/runs/nosep_h4d3_n65/response_summary.json",
+    "data/continuum/thickness/formal_h1_n65/native_thickness_stress.csv",
+    "data/continuum/thickness/formal_h2_n65/native_thickness_stress.csv",
+    "data/continuum/thickness/formal_h4_n65/native_thickness_stress.csv",
+    "data/continuum/thickness/formal_h4d3_n65/native_thickness_stress.csv",
+    "data/continuum/thickness/nosep_h1_n65/native_thickness_stress.csv",
+    "data/continuum/thickness/nosep_h2_n65/native_thickness_stress.csv",
+    "data/continuum/thickness/nosep_h4d3_n65/native_thickness_stress.csv",
+    "data/decision/certificate_sensitivity_data.json",
+    "data/decision/complete_cost_calibration.csv",
+    "data/decision/complete_cost_paths.csv",
+    "data/decision/histories/N1_P10.json",
+    "data/decision/histories/N6_P10.json",
+    "data/decision/paired_policy_timings.csv",
+    "data/decision/paired_sweep_timings.csv",
+    "data/decision/path_metrics.csv",
+    "data/decision/training_metrics.csv",
+    "data/mechanism/results/O1_P01.mat",
+    "data/mechanism/results/O1_P04.mat",
+    "data/mechanism/results/O1_P07.mat",
+    "data/mechanism/results/O1_P10.mat",
+    "data/mechanism/results/O1_PH1.mat",
+    "data/mechanism/results/O1_PH2.mat",
+    "data/mechanism/results/O1_PH3.mat",
+    "data/mechanism/results/O1_PH4.mat",
+    "data/mechanism/results/O2_P01.mat",
+    "data/mechanism/results/O2_P04.mat",
+    "data/mechanism/results/O2_P07.mat",
+    "data/mechanism/results/O2_P10.mat",
+    "data/mechanism/results/O2_PH1.mat",
+    "data/mechanism/results/O2_PH2.mat",
+    "data/mechanism/results/O2_PH3.mat",
+    "data/mechanism/results/O2_PH4.mat",
+    "data/mechanism/results/O3_P01.mat",
+    "data/mechanism/results/O3_P04.mat",
+    "data/mechanism/results/O3_P07.mat",
+    "data/mechanism/results/O3_P10.mat",
+    "data/mechanism/results/O3_PH1.mat",
+    "data/mechanism/results/O3_PH2.mat",
+    "data/mechanism/results/O3_PH3.mat",
+    "data/mechanism/results/O3_PH4.mat",
+    "data/mechanism/results/O4_P01.mat",
+    "data/mechanism/results/O4_P04.mat",
+    "data/mechanism/results/O4_P07.mat",
+    "data/mechanism/results/O4_P10.mat",
+    "data/mechanism/results/O4_PH1.mat",
+    "data/mechanism/results/O4_PH2.mat",
+    "data/mechanism/results/O4_PH2_PRE120.mat",
+    "data/mechanism/results/O4_PH2_PRE80.mat",
+    "data/mechanism/results/O4_PH3.mat",
+    "data/mechanism/results/O4_PH4.mat",
+    "data/parameter/figures/periodic_comparison_data.json",
+    "data/parameter/figures/phase_maps_data.json",
+    "data/methodology/methodology_data.json",
+    "data/methodology/event_curve_data.json"
+  ],
+  "source_files": [
+    "../Code_and_Data/models/engineering/models/contact/Scientific_Colour_Maps_License.txt",
+    "../Code_and_Data/models/engineering/models/contact/Visual_Style_Specifications.json",
+    "../Code_and_Data/models/engineering/models/contact/batlow_RGB.txt",
+    "../Code_and_Data/models/engineering/models/contact/publication_figure.m",
+    "../Code_and_Data/models/engineering/models/contact/publication_main_layout.m",
+    "../Code_and_Data/models/engineering/models/contact/publication_notation.m",
+    "../Code_and_Data/models/engineering/models/contact/publication_panels.m",
+    "../Code_and_Data/models/engineering/models/contact/publication_pdf_canvas.py",
+    "../Code_and_Data/models/engineering/models/contact/publication_supplement_layout.m",
+    "../Code_and_Data/models/engineering/models/contact/publication_visual_standard.m",
+    "../Code_and_Data/models/engineering/models/contact/vik_RGB.txt",
+    "../Code_and_Data/models/engineering/utilities/plot_engineering_figures.m",
+    "source/certificate/Scientific_Colour_Maps_License.txt",
+    "source/certificate/Visual_Style_Specifications.json",
+    "source/certificate/batlow_RGB.txt",
+    "source/certificate/code/paint_vector_cells.m",
+    "source/certificate/plot_bound_dominance.m",
+    "source/certificate/publication_figure.m",
+    "source/certificate/publication_main_layout.m",
+    "source/certificate/publication_notation.m",
+    "source/certificate/publication_panels.m",
+    "source/certificate/publication_pdf_canvas.py",
+    "source/certificate/publication_supplement_layout.m",
+    "source/certificate/publication_visual_standard.m",
+    "source/certificate/vik_RGB.txt",
+    "source/continuum/Scientific_Colour_Maps_License.txt",
+    "source/continuum/Visual_Style_Specifications.json",
+    "source/continuum/batlow_RGB.txt",
+    "source/continuum/plot_continuum_extensions.m",
+    "source/continuum/plot_continuum_figures.m",
+    "source/continuum/plot_mesh_refinement.m",
+    "source/continuum/publication_figure.m",
+    "source/continuum/publication_main_layout.m",
+    "source/continuum/publication_notation.m",
+    "source/continuum/publication_panels.m",
+    "source/continuum/publication_pdf_canvas.py",
+    "source/continuum/publication_supplement_layout.m",
+    "source/continuum/publication_visual_standard.m",
+    "source/continuum/vik_RGB.txt",
+    "source/decision/Scientific_Colour_Maps_License.txt",
+    "source/decision/Visual_Style_Specifications.json",
+    "source/decision/batlow_RGB.txt",
+    "source/decision/plot_certificate_sensitivity.m",
+    "source/decision/plot_complete_ring_cost.m",
+    "source/decision/plot_computation_performance.m",
+    "source/decision/plot_decision_figures.m",
+    "source/decision/publication_figure.m",
+    "source/decision/publication_main_layout.m",
+    "source/decision/publication_notation.m",
+    "source/decision/publication_panels.m",
+    "source/decision/publication_pdf_canvas.py",
+    "source/decision/publication_supplement_layout.m",
+    "source/decision/publication_visual_standard.m",
+    "source/decision/vik_RGB.txt",
+    "source/mechanism/Scientific_Colour_Maps_License.txt",
+    "source/mechanism/Visual_Style_Specifications.json",
+    "source/mechanism/batlow_RGB.txt",
+    "source/mechanism/code/material_demand_at.m",
+    "source/mechanism/dependencies/README.txt",
+    "source/mechanism/plot_mechanism_figures.m",
+    "source/mechanism/publication_figure.m",
+    "source/mechanism/publication_main_layout.m",
+    "source/mechanism/publication_notation.m",
+    "source/mechanism/publication_panels.m",
+    "source/mechanism/publication_pdf_canvas.py",
+    "source/mechanism/publication_supplement_layout.m",
+    "source/mechanism/publication_visual_standard.m",
+    "source/mechanism/vik_RGB.txt",
+    "source/methodology/Figure_1_Methodology.pptx",
+    "source/parameter/Scientific_Colour_Maps_License.txt",
+    "source/parameter/Visual_Style_Specifications.json",
+    "source/parameter/batlow_RGB.txt",
+    "source/parameter/code/paint_vector_cells.m",
+    "source/parameter/plot_periodic_comparison.m",
+    "source/parameter/plot_phase_maps.m",
+    "source/parameter/publication_figure.m",
+    "source/parameter/publication_main_layout.m",
+    "source/parameter/publication_notation.m",
+    "source/parameter/publication_panels.m",
+    "source/parameter/publication_pdf_canvas.py",
+    "source/parameter/publication_supplement_layout.m",
+    "source/parameter/publication_visual_standard.m",
+    "source/parameter/vik_RGB.txt"
+  ],
+  "figures": [
+    {
+      "number": "1",
+      "id": "F_COMPLETE_WORKFLOW",
+      "folder": "../../Figure_1_Methodology_final",
+      "caption_file": "Mappings/Main/Fig_01/Caption.txt",
+      "plotting_source": "",
+      "generated_stem": "Native editable PowerPoint",
+      "native_source": "source/methodology/Figure_1_Methodology.pptx",
+      "assets": [
+        {
+          "path": "../../Figure_1_Methodology_final/Figure_1_Methodology.pdf"
+        },
+        {
+          "path": "source/methodology/Figure_1_Methodology.pptx"
+        },
+        {
+          "path": "../../Figures_Final/Main_Manuscript/Figure_01/Figure_01.emf"
+        }
+      ],
+      "shared_input_directory": "data/methodology"
+    },
+    {
+      "number": "2",
+      "id": "F_GLOBAL_LOCAL_CERTIFICATES",
+      "folder": "../../Figures/Main/Fig_02",
+      "caption_file": "Mappings/Main/Fig_02/Caption.txt",
+      "plotting_group": "certificate",
+      "plotting_source": "source/certificate/plot_bound_dominance.m",
+      "generated_stem": "certificate/global_bound_dominance",
+      "shared_input_directory": "data/certificate",
+      "native_source": "../../Figures/Main/Fig_02/F_GLOBAL_LOCAL_CERTIFICATES.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_02/F_GLOBAL_LOCAL_CERTIFICATES.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_02/F_GLOBAL_LOCAL_CERTIFICATES.pdf"
+        }
+      ]
+    },
+    {
+      "number": "3",
+      "id": "F_EVENT_COMPETITION",
+      "folder": "../../Figures/Main/Fig_03",
+      "caption_file": "Mappings/Main/Fig_03/Caption.txt",
+      "plotting_group": "mechanism",
+      "plotting_source": "source/mechanism/plot_mechanism_figures.m",
+      "generated_stem": "mechanism/figures/event_resolved_material_competition",
+      "shared_input_directory": "data/mechanism",
+      "native_source": "../../Figures/Main/Fig_03/F_EVENT_COMPETITION.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_03/F_EVENT_COMPETITION.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_03/F_EVENT_COMPETITION.pdf"
+        }
+      ]
+    },
+    {
+      "number": "4",
+      "id": "F_CONTROLLED_PHASE",
+      "folder": "../../Figures/Main/Fig_04",
+      "caption_file": "Mappings/Main/Fig_04/Caption.txt",
+      "plotting_group": "mechanism",
+      "plotting_source": "source/mechanism/plot_mechanism_figures.m",
+      "generated_stem": "mechanism/figures/phase_control_mechanism",
+      "shared_input_directory": "data/mechanism",
+      "native_source": "../../Figures/Main/Fig_04/F_CONTROLLED_PHASE.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_04/F_CONTROLLED_PHASE.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_04/F_CONTROLLED_PHASE.pdf"
+        }
+      ]
+    },
+    {
+      "number": "5",
+      "id": "F_PRELOAD_SIMILARITY",
+      "folder": "../../Figures/Main/Fig_05",
+      "caption_file": "Mappings/Main/Fig_05/Caption.txt",
+      "plotting_group": "mechanism",
+      "plotting_source": "source/mechanism/plot_mechanism_figures.m",
+      "generated_stem": "mechanism/figures/preload_homogeneity_mechanism",
+      "shared_input_directory": "data/mechanism",
+      "native_source": "../../Figures/Main/Fig_05/F_PRELOAD_SIMILARITY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_05/F_PRELOAD_SIMILARITY.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_05/F_PRELOAD_SIMILARITY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "6",
+      "id": "F_PHASE_MAP_O3",
+      "folder": "../../Figures/Main/Fig_06",
+      "caption_file": "Mappings/Main/Fig_06/Caption.txt",
+      "plotting_group": "parameter",
+      "plotting_source": "source/parameter/plot_phase_maps.m",
+      "generated_stem": "parameter/phase_amplitude_O3",
+      "shared_input_directory": "data/parameter",
+      "native_source": "../../Figures/Main/Fig_06/F_PHASE_MAP_O3.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_06/F_PHASE_MAP_O3.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_06/F_PHASE_MAP_O3.pdf"
+        }
+      ]
+    },
+    {
+      "number": "7",
+      "id": "F_PHASE_MAP_O4",
+      "folder": "../../Figures/Main/Fig_07",
+      "caption_file": "Mappings/Main/Fig_07/Caption.txt",
+      "plotting_group": "parameter",
+      "plotting_source": "source/parameter/plot_phase_maps.m",
+      "generated_stem": "parameter/phase_amplitude_O4",
+      "shared_input_directory": "data/parameter",
+      "native_source": "../../Figures/Main/Fig_07/F_PHASE_MAP_O4.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_07/F_PHASE_MAP_O4.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_07/F_PHASE_MAP_O4.pdf"
+        }
+      ]
+    },
+    {
+      "number": "8",
+      "id": "F_COUNTING_CONVENTION",
+      "folder": "../../Figures/Main/Fig_08",
+      "caption_file": "Mappings/Main/Fig_08/Caption.txt",
+      "plotting_group": "parameter",
+      "plotting_source": "source/parameter/plot_periodic_comparison.m",
+      "generated_stem": "parameter/finite_periodic_comparison",
+      "shared_input_directory": "data/parameter",
+      "native_source": "../../Figures/Main/Fig_08/F_COUNTING_CONVENTION.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_08/F_COUNTING_CONVENTION.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_08/F_COUNTING_CONVENTION.pdf"
+        }
+      ]
+    },
+    {
+      "number": "9",
+      "id": "F_QUERY_EFFICIENCY",
+      "folder": "../../Figures/Main/Fig_09",
+      "caption_file": "Mappings/Main/Fig_09/Caption.txt",
+      "plotting_group": "decision",
+      "plotting_source": "source/decision/plot_decision_figures.m",
+      "generated_stem": "decision/figures/certified_query_efficiency",
+      "shared_input_directory": "data/decision",
+      "native_source": "../../Figures/Main/Fig_09/F_QUERY_EFFICIENCY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_09/F_QUERY_EFFICIENCY.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_09/F_QUERY_EFFICIENCY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "10",
+      "id": "F_EXPONENT_COMPONENTS",
+      "folder": "../../Figures/Main/Fig_10",
+      "caption_file": "Mappings/Main/Fig_10/Caption.txt",
+      "plotting_group": "decision",
+      "plotting_source": "source/decision/plot_certificate_sensitivity.m",
+      "generated_stem": "decision/figures/exponent_and_bound_component_comparison",
+      "shared_input_directory": "data/decision",
+      "native_source": "../../Figures/Main/Fig_10/F_EXPONENT_COMPONENTS.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_10/F_EXPONENT_COMPONENTS.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_10/F_EXPONENT_COMPONENTS.pdf"
+        }
+      ]
+    },
+    {
+      "number": "11",
+      "id": "F_COMPUTATIONAL_COST",
+      "folder": "../../Figures/Main/Fig_11",
+      "caption_file": "Mappings/Main/Fig_11/Caption.txt",
+      "plotting_group": "decision",
+      "plotting_source": "source/decision/plot_complete_ring_cost.m",
+      "generated_stem": "decision/figures/F_COMPUTATIONAL_COST",
+      "shared_input_directory": "data/decision",
+      "native_source": "../../Figures/Main/Fig_11/F_COMPUTATIONAL_COST.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_11/F_COMPUTATIONAL_COST.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_11/F_COMPUTATIONAL_COST.pdf"
+        }
+      ]
+    },
+    {
+      "number": "12",
+      "id": "F_FE_FIELD_CERTIFICATION",
+      "bookmark": "F_FE_FIELD_CERTIFICATION",
+      "folder": "../../Figures/Main/Fig_12",
+      "plotting_group": "engineering",
+      "plotting_source": "../Code_and_Data/models/engineering/utilities/plot_engineering_figures.m",
+      "generated_stem": "engineering/contact/figures/F_FE_FIELD_CERTIFICATION",
+      "shared_input_directory": "../Code_and_Data/reference_data/engineering",
+      "caption_file": "Mappings/Main/Fig_12/Caption.txt",
+      "native_source": "../../Figures/Main/Fig_12/F_FE_FIELD_CERTIFICATION.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_12/F_FE_FIELD_CERTIFICATION.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_12/F_FE_FIELD_CERTIFICATION.pdf"
+        }
+      ]
+    },
+    {
+      "number": "13",
+      "id": "F_FE_PREDICTION_MECHANISM",
+      "bookmark": "F_FE_PREDICTION_MECHANISM",
+      "folder": "../../Figures/Main/Fig_13",
+      "plotting_group": "engineering",
+      "plotting_source": "../Code_and_Data/models/engineering/utilities/plot_engineering_figures.m",
+      "generated_stem": "engineering/contact/figures/F_FE_PREDICTION_MECHANISM",
+      "shared_input_directory": "../Code_and_Data/reference_data/engineering",
+      "caption_file": "Mappings/Main/Fig_13/Caption.txt",
+      "native_source": "../../Figures/Main/Fig_13/F_FE_PREDICTION_MECHANISM.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_13/F_FE_PREDICTION_MECHANISM.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_13/F_FE_PREDICTION_MECHANISM.pdf"
+        }
+      ]
+    },
+    {
+      "number": "14",
+      "id": "F_CONTINUUM_OBSERVATIONS",
+      "folder": "../../Figures/Main/Fig_14",
+      "caption_file": "Mappings/Main/Fig_14/Caption.txt",
+      "plotting_source": "source/continuum/plot_continuum_extensions.m",
+      "generated_stem": "continuum/figures/continuum_structure_and_observation",
+      "bookmark": "C05_F12",
+      "plotting_group": "continuum",
+      "shared_input_directory": "data/continuum",
+      "native_source": "../../Figures/Main/Fig_14/F_CONTINUUM_OBSERVATIONS.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_14/F_CONTINUUM_OBSERVATIONS.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_14/F_CONTINUUM_OBSERVATIONS.pdf"
+        }
+      ]
+    },
+    {
+      "number": "15",
+      "id": "F_NORMAL_CONSTRAINT_TRANSFER",
+      "folder": "../../Figures/Main/Fig_15",
+      "caption_file": "Mappings/Main/Fig_15/Caption.txt",
+      "plotting_group": "continuum",
+      "plotting_source": "source/continuum/plot_continuum_extensions.m",
+      "generated_stem": "continuum/figures/normal_constraint_load_transfer",
+      "shared_input_directory": "data/continuum",
+      "bookmark": "C05_F13",
+      "native_source": "../../Figures/Main/Fig_15/F_NORMAL_CONSTRAINT_TRANSFER.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_15/F_NORMAL_CONSTRAINT_TRANSFER.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_15/F_NORMAL_CONSTRAINT_TRANSFER.pdf"
+        }
+      ]
+    },
+    {
+      "number": "16",
+      "id": "F_PERSISTENT_MATERIAL_DEMAND",
+      "folder": "../../Figures/Main/Fig_16",
+      "caption_file": "Mappings/Main/Fig_16/Caption.txt",
+      "plotting_group": "continuum",
+      "plotting_source": "source/continuum/plot_continuum_figures.m",
+      "generated_stem": "continuum/figures/fe_fixed_material_demand",
+      "shared_input_directory": "data/continuum",
+      "bookmark": "C05_F14",
+      "native_source": "../../Figures/Main/Fig_16/F_PERSISTENT_MATERIAL_DEMAND.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_16/F_PERSISTENT_MATERIAL_DEMAND.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_16/F_PERSISTENT_MATERIAL_DEMAND.pdf"
+        }
+      ]
+    },
+    {
+      "number": "17",
+      "id": "F_NORMAL_CONSTRAINT_COMPETITION",
+      "folder": "../../Figures/Main/Fig_17",
+      "caption_file": "Mappings/Main/Fig_17/Caption.txt",
+      "plotting_group": "continuum",
+      "plotting_source": "source/continuum/plot_continuum_extensions.m",
+      "generated_stem": "continuum/figures/fixed_material_counterfactual",
+      "shared_input_directory": "data/continuum",
+      "bookmark": "C05_F15",
+      "native_source": "../../Figures/Main/Fig_17/F_NORMAL_CONSTRAINT_COMPETITION.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_17/F_NORMAL_CONSTRAINT_COMPETITION.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_17/F_NORMAL_CONSTRAINT_COMPETITION.pdf"
+        }
+      ]
+    },
+    {
+      "number": "18",
+      "id": "F_THICKNESS_MECHANICS",
+      "folder": "../../Figures/Main/Fig_18",
+      "caption_file": "Mappings/Main/Fig_18/Caption.txt",
+      "plotting_group": "continuum",
+      "plotting_source": "source/continuum/plot_continuum_extensions.m",
+      "generated_stem": "continuum/figures/thickness_resolved_mechanics",
+      "shared_input_directory": "data/continuum",
+      "bookmark": "C05_F16",
+      "native_source": "../../Figures/Main/Fig_18/F_THICKNESS_MECHANICS.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_18/F_THICKNESS_MECHANICS.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_18/F_THICKNESS_MECHANICS.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S1",
+      "id": "F_EVENT_HIERARCHY",
+      "folder": "../../Figures/Supplementary/Fig_S1",
+      "caption_file": "Mappings/Supplementary/Fig_S1/Caption.txt",
+      "plotting_source": "source/mechanism/plot_mechanism_figures.m",
+      "generated_stem": "mechanism/figures/event_hierarchy_across_histories",
+      "plotting_group": "mechanism",
+      "shared_input_directory": "data/mechanism",
+      "native_source": "../../Figures/Supplementary/Fig_S1/F_EVENT_HIERARCHY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S1/F_EVENT_HIERARCHY.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S1/F_EVENT_HIERARCHY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S2",
+      "id": "F_DECISION_QUALITY",
+      "folder": "../../Figures/Supplementary/Fig_S2",
+      "caption_file": "Mappings/Supplementary/Fig_S2/Caption.txt",
+      "plotting_source": "source/decision/plot_decision_figures.m",
+      "generated_stem": "decision/figures/certified_decision_quality",
+      "plotting_group": "decision",
+      "shared_input_directory": "data/decision",
+      "native_source": "../../Figures/Supplementary/Fig_S2/F_DECISION_QUALITY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S2/F_DECISION_QUALITY.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S2/F_DECISION_QUALITY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S3",
+      "id": "F_QUERY_HETEROGENEITY",
+      "folder": "../../Figures/Supplementary/Fig_S3",
+      "caption_file": "Mappings/Supplementary/Fig_S3/Caption.txt",
+      "plotting_source": "source/decision/plot_decision_figures.m",
+      "generated_stem": "decision/figures/contact_and_certificate_progress",
+      "plotting_group": "decision",
+      "shared_input_directory": "data/decision",
+      "native_source": "../../Figures/Supplementary/Fig_S3/F_QUERY_HETEROGENEITY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S3/F_QUERY_HETEROGENEITY.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S3/F_QUERY_HETEROGENEITY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S4",
+      "id": "F_KERNEL_PERFORMANCE",
+      "folder": "../../Figures/Supplementary/Fig_S4",
+      "caption_file": "Mappings/Supplementary/Fig_S4/Caption.txt",
+      "plotting_source": "source/decision/plot_computation_performance.m",
+      "generated_stem": "decision/figures/rainflow_computational_efficiency",
+      "plotting_group": "decision",
+      "shared_input_directory": "data/decision",
+      "native_source": "../../Figures/Supplementary/Fig_S4/F_KERNEL_PERFORMANCE.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S4/F_KERNEL_PERFORMANCE.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S4/F_KERNEL_PERFORMANCE.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S5",
+      "id": "F_CONTINUUM_INPUT_PRESSURE",
+      "folder": "../../Figures/Supplementary/Fig_S5",
+      "caption_file": "Mappings/Supplementary/Fig_S5/Caption.txt",
+      "plotting_source": "source/continuum/plot_continuum_figures.m",
+      "generated_stem": "continuum/figures/fe_model_contact_field",
+      "bookmark": "F_CONTINUUM_INPUT_PRESSURE",
+      "plotting_group": "continuum",
+      "shared_input_directory": "data/continuum",
+      "native_source": "../../Figures/Supplementary/Fig_S5/F_CONTINUUM_INPUT_PRESSURE.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S5/F_CONTINUUM_INPUT_PRESSURE.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S5/F_CONTINUUM_INPUT_PRESSURE.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S6",
+      "id": "F_CONTINUUM_PRELOAD_ENERGY",
+      "folder": "../../Figures/Supplementary/Fig_S6",
+      "caption_file": "Mappings/Supplementary/Fig_S6/Caption.txt",
+      "plotting_source": "source/continuum/plot_continuum_figures.m",
+      "generated_stem": "continuum/figures/fe_preload_contact_transfer",
+      "bookmark": "F_CONTINUUM_PRELOAD_ENERGY",
+      "plotting_group": "continuum",
+      "shared_input_directory": "data/continuum",
+      "native_source": "../../Figures/Supplementary/Fig_S6/F_CONTINUUM_PRELOAD_ENERGY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S6/F_CONTINUUM_PRELOAD_ENERGY.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S6/F_CONTINUUM_PRELOAD_ENERGY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S7",
+      "id": "F_CONTINUUM_DISCRETIZATION",
+      "folder": "../../Figures/Supplementary/Fig_S7",
+      "caption_file": "Mappings/Supplementary/Fig_S7/Caption.txt",
+      "plotting_source": "source/continuum/plot_continuum_figures.m",
+      "generated_stem": "continuum/figures/fe_discretization_evidence",
+      "bookmark": "F_CONTINUUM_DISCRETIZATION",
+      "plotting_group": "continuum",
+      "shared_input_directory": "data/continuum",
+      "native_source": "../../Figures/Supplementary/Fig_S7/F_CONTINUUM_DISCRETIZATION.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S7/F_CONTINUUM_DISCRETIZATION.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S7/F_CONTINUUM_DISCRETIZATION.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S8",
+      "id": "F_CONTINUUM_MESH_SENSITIVITY",
+      "bookmark": "F_CONTINUUM_MESH_SENSITIVITY",
+      "folder": "../../Figures/Supplementary/Fig_S8",
+      "plotting_group": "continuum",
+      "plotting_source": "source/continuum/plot_mesh_refinement.m",
+      "generated_stem": "continuum/figures/continuum_mesh_refinement",
+      "shared_input_directory": "data/continuum",
+      "caption_file": "Mappings/Supplementary/Fig_S8/Caption.txt",
+      "native_source": "../../Figures/Supplementary/Fig_S8/F_CONTINUUM_MESH_SENSITIVITY.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S8/F_CONTINUUM_MESH_SENSITIVITY.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S8/F_CONTINUUM_MESH_SENSITIVITY.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S9",
+      "id": "S_FE_DISCRETIZATION",
+      "bookmark": "S_FE_DISCRETIZATION",
+      "folder": "../../Figures/Supplementary/Fig_S9",
+      "plotting_group": "engineering",
+      "plotting_source": "../Code_and_Data/models/engineering/utilities/plot_engineering_figures.m",
+      "generated_stem": "engineering/contact/figures/S_FE_DISCRETIZATION",
+      "shared_input_directory": "../Code_and_Data/reference_data/engineering",
+      "caption_file": "Mappings/Supplementary/Fig_S9/Caption.txt",
+      "native_source": "../../Figures/Supplementary/Fig_S9/S_FE_DISCRETIZATION.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S9/S_FE_DISCRETIZATION.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S9/S_FE_DISCRETIZATION.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S10",
+      "id": "S_FE_COST_TOLERANCE",
+      "bookmark": "S_FE_COST_TOLERANCE",
+      "folder": "../../Figures/Supplementary/Fig_S10",
+      "plotting_group": "engineering",
+      "plotting_source": "../Code_and_Data/models/engineering/utilities/plot_engineering_figures.m",
+      "generated_stem": "engineering/contact/figures/S_FE_COST_TOLERANCE",
+      "shared_input_directory": "../Code_and_Data/reference_data/engineering",
+      "caption_file": "Mappings/Supplementary/Fig_S10/Caption.txt",
+      "native_source": "../../Figures/Supplementary/Fig_S10/S_FE_COST_TOLERANCE.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S10/S_FE_COST_TOLERANCE.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S10/S_FE_COST_TOLERANCE.pdf"
+        }
+      ]
+    }
+  ]
+}

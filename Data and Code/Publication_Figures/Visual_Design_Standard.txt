@@ -1,0 +1,36 @@
+SCIENTIFIC FIGURE DESIGN
+
+White background. Times New Roman for ordinary text. Native Office mathematics retains a mathematical font. Quantitative axes use 9 pt, legends 8.5 pt and bold panel letters 10 pt at the supplied canvas size. Figure 1 and the graphical abstract retain explanatory module labels. Quantitative panels use only parenthesized lowercase letters at the upper left.
+
+Legends and guides
+Panel keys identify the series on their own axes. The four operator comparisons in Figure 4 share the same key. Reference lines use neutral dashes or dots. The paired heat maps share limits by quantity. Loss maps distinguish selection by the fully compressed fifth-power controller from selection by the unilateral third-power controller. Both use the unilateral fifth-power demand as the evaluation criterion.
+
+Categorical palette
+Blue #0072B2. Vermilion #D55E00. Teal #009E73. Purple #CC79A7. Orange #E69F00. Sky blue #56B4E9. Yellow #F0E442. Dark neutral #222222. Gray #737373. Light gray #BFBFBF.
+
+Semantic encoding
+Uniform queries use gray, dotted lines and circles. Residual queries use blue, dashed lines and squares. Goal-aware queries use vermilion, solid lines and triangles. Existing isolated points retain markers. Continuous histories are not resampled to create markers.
+Separation permitted uses blue. Normal separation prevented uses vermilion. When line style identifies extrema, maxima are solid and minima dashed for both laws.
+Exterior observations use vermilion and mid-plane observations blue. In panels comparing both law and layer, color identifies law while line and marker identify layer.
+Applied force uses blue, interface normal force vermilion and total bolt axial force orange.
+Cost components use teal for rainflow, orange for certificates, purple for allocation, sky blue for residual evaluation, gray for nonlinear solves and light gray for other online work. Aggregated remaining work is dark neutral.
+Root intervals use blue, integral intervals gray and hybrid/local certification teal. Certified stress bounds use blue and actual errors teal.
+Phase-coupled, harmonic-mixture and biased-cycle loads use blue, vermilion and teal. A second factor such as direct/adaptive evaluation takes precedence over family line styles when both factors appear in one panel.
+
+Continuous fields
+The original 256-row batlow table defines sequential colors. The vik table defines signed diverging colors centered at zero. Discrete bolt identities retain a categorical palette. Corresponding physical quantities in Figures 6 and 7 use the same color limits. White solid curves show sampled first release. Exact grid values and bin definitions are retained in the plotting data and programs.
+
+Sources
+Okabe and Ito categorical colors, credited in Wong, Color blindness, Nature Methods 8, 441 (2011), https://doi.org/10.1038/nmeth.1618 and the author correction https://doi.org/10.1038/s41592-023-01974-0.
+Crameri, Shephard and Heron, The misuse of colour in science communication, Nature Communications 11, 5444 (2020), https://doi.org/10.1038/s41467-020-19160-7.
+Original batlow and vik tables, https://www.fabiocrameri.ch/colourmaps/ and https://doi.org/10.5281/zenodo.24343380. The applicable MIT license accompanies the plotting programs.
+
+Mathematical typography
+Scalars and scalar-valued functions use regular italic symbols. Complete vectors, matrices and vector-valued maps use bold italic symbols. Scalar components use regular italic symbols. A state or query index may identify a complete vector and does not automatically imply a scalar component. The all-ones vector is bold upright. Numeric indices, defined mathematical functions, mathematical constants, units, transpose T, descriptive qualifiers and literal software output names are upright. Variable, coordinate and running-index subscripts remain italic. Units are separated from numerical values, including percent. Composite unit products are explicit. Native Office mathematical objects retain Cambria Math and their editable structure. Ordinary figure text retains Times New Roman.
+
+Typography authorities
+ISO 80000-1:2022, https://www.iso.org/standard/76921.html
+ISO 80000-2:2019, https://www.iso.org/standard/64973.html
+ISO House Style, https://www.iso.org/ISO-house-style.html
+BIPM, The International System of Units, https://www.bipm.org/en/si-brochure
+NIST, Typefaces for Symbols in Scientific Manuscripts, https://pml.nist.gov/cuu/pdf/typefaces.pdf

@@ -1,0 +1,1240 @@
+{
+  "exponent": 5,
+  "reference_stress_MPa": 108.22536130248884,
+  "endpoints": 33,
+  "materials_per_path": 384,
+  "width_threshold": 0.1,
+  "loss_threshold": 0.05,
+  "units_of_evaluation": "72 deterministic paths nested in 6 calibrated eight-coordinate operators",
+  "comparison": "Same goal-aware terminal displacement histories, residual radii and all material competitors. Result-informed certificate-component diagnostic.",
+  "counts": {
+    "root": 10,
+    "hybrid": 72
+  },
+  "rows": [
+    {
+      "path_id": "N1_P01",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 10,
+      "certified_trace_materials": 142,
+      "root": {
+        "width": 1.1374145932207558,
+        "location_loss_bound": 0.7250648962228019,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.1115678120110297e-08,
+        "location_loss_bound": 4.11156773072463e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P02",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 10,
+      "certified_trace_materials": 144,
+      "root": {
+        "width": 1.0146329955574909,
+        "location_loss_bound": 0.6731386520698892,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.997458513479164e-08,
+        "location_loss_bound": 3.997458430937684e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P03",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 14,
+      "certified_trace_materials": 167,
+      "root": {
+        "width": 0.8496211496663201,
+        "location_loss_bound": 0.596304634927213,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.151112560071919e-08,
+        "location_loss_bound": 4.151112475980767e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P04",
+      "operator": "N1",
+      "selected_material": 129,
+      "queries": 24,
+      "certified_trace_materials": 144,
+      "root": {
+        "width": 0.5847762310057677,
+        "location_loss_bound": 0.45247725817892104,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 5.415617419790513e-08,
+        "location_loss_bound": 5.4156172768493605e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P05",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 20,
+      "certified_trace_materials": 180,
+      "root": {
+        "width": 0.5794829279814019,
+        "location_loss_bound": 0.44930161909222754,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.7213574970831086e-08,
+        "location_loss_bound": 4.72135738283086e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P06",
+      "operator": "N1",
+      "selected_material": 129,
+      "queries": 19,
+      "certified_trace_materials": 144,
+      "root": {
+        "width": 0.8917137420169897,
+        "location_loss_bound": 0.6188980463518341,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 5.328231953278679e-08,
+        "location_loss_bound": 5.3282318113190286e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P07",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 25,
+      "certified_trace_materials": 178,
+      "root": {
+        "width": 0.7169600707286992,
+        "location_loss_bound": 0.5277663653970504,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.2613707297950597e-09,
+        "location_loss_bound": 1.2613706745767672e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P08",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 24,
+      "certified_trace_materials": 100,
+      "root": {
+        "width": 0.7682640522060712,
+        "location_loss_bound": 0.5550511350922829,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.2809998980806357e-09,
+        "location_loss_bound": 1.2809998617413498e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P09",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 28,
+      "certified_trace_materials": 197,
+      "root": {
+        "width": 0.5494983696581999,
+        "location_loss_bound": 0.4310639113935725,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.1410360403626508e-09,
+        "location_loss_bound": 1.1410360434283007e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P10",
+      "operator": "N1",
+      "selected_material": 177,
+      "queries": 26,
+      "certified_trace_materials": 96,
+      "root": {
+        "width": 0.5512169952721581,
+        "location_loss_bound": 0.4321208241350364,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.3171374413704166e-09,
+        "location_loss_bound": 1.3171373991482938e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P11",
+      "operator": "N1",
+      "selected_material": 81,
+      "queries": 28,
+      "certified_trace_materials": 132,
+      "root": {
+        "width": 0.9860283655585882,
+        "location_loss_bound": 0.6604279965532976,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.6389921531324964e-09,
+        "location_loss_bound": 1.6389921642101513e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N1_P12",
+      "operator": "N1",
+      "selected_material": 336,
+      "queries": 30,
+      "certified_trace_materials": 121,
+      "root": {
+        "width": 0.32643807930384433,
+        "location_loss_bound": 0.2806333701359691,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.951296749762594e-09,
+        "location_loss_bound": 1.951296790814183e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P01",
+      "operator": "N2",
+      "selected_material": 177,
+      "queries": 4,
+      "certified_trace_materials": 238,
+      "root": {
+        "width": 0.4423014846560062,
+        "location_loss_bound": 0.36220056158898306,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.003201396447392195,
+        "location_loss_bound": 0.0031962801674058072,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P02",
+      "operator": "N2",
+      "selected_material": 177,
+      "queries": 14,
+      "certified_trace_materials": 194,
+      "root": {
+        "width": 0.28529898521696173,
+        "location_loss_bound": 0.24968197777401624,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.053862766174118e-08,
+        "location_loss_bound": 3.0538627182608025e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P03",
+      "operator": "N2",
+      "selected_material": 177,
+      "queries": 7,
+      "certified_trace_materials": 168,
+      "root": {
+        "width": 0.8774352085509788,
+        "location_loss_bound": 0.6098731300315452,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.9985636241019716e-08,
+        "location_loss_bound": 2.998563575218327e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P04",
+      "operator": "N2",
+      "selected_material": 129,
+      "queries": 15,
+      "certified_trace_materials": 112,
+      "root": {
+        "width": 0.32247296735613296,
+        "location_loss_bound": 0.2805206616511865,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.07068851977959e-08,
+        "location_loss_bound": 4.0706884418817424e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P05",
+      "operator": "N2",
+      "selected_material": 82,
+      "queries": 17,
+      "certified_trace_materials": 126,
+      "root": {
+        "width": 0.2786204998704022,
+        "location_loss_bound": 0.24455191190130077,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.368196128486794e-08,
+        "location_loss_bound": 4.368196038218031e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P06",
+      "operator": "N2",
+      "selected_material": 82,
+      "queries": 16,
+      "certified_trace_materials": 182,
+      "root": {
+        "width": 0.41581217722026265,
+        "location_loss_bound": 0.34424214029644806,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.03338032395697921,
+        "location_loss_bound": 0.03283234677123337,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P07",
+      "operator": "N2",
+      "selected_material": 177,
+      "queries": 24,
+      "certified_trace_materials": 165,
+      "root": {
+        "width": 0.29169606305894014,
+        "location_loss_bound": 0.2545678441054581,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.328713913896839e-09,
+        "location_loss_bound": 1.3287139166706652e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P08",
+      "operator": "N2",
+      "selected_material": 177,
+      "queries": 16,
+      "certified_trace_materials": 106,
+      "root": {
+        "width": 0.9606367981262195,
+        "location_loss_bound": 0.6489393084178408,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.3126121765637187e-09,
+        "location_loss_bound": 1.3126121300999216e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P09",
+      "operator": "N2",
+      "selected_material": 177,
+      "queries": 13,
+      "certified_trace_materials": 82,
+      "root": {
+        "width": 0.9264834728626976,
+        "location_loss_bound": 0.6331718469992984,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.3398339652210765e-09,
+        "location_loss_bound": 1.3398339104853108e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P10",
+      "operator": "N2",
+      "selected_material": 129,
+      "queries": 21,
+      "certified_trace_materials": 83,
+      "root": {
+        "width": 0.777421544892832,
+        "location_loss_bound": 0.5598153051864722,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.344805533394692e-09,
+        "location_loss_bound": 2.344805571929953e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P11",
+      "operator": "N2",
+      "selected_material": 273,
+      "queries": 20,
+      "certified_trace_materials": 100,
+      "root": {
+        "width": 1.0527640703232233,
+        "location_loss_bound": 0.6897120419867611,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.154581774127113e-09,
+        "location_loss_bound": 2.1545817352475183e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N2_P12",
+      "operator": "N2",
+      "selected_material": 81,
+      "queries": 32,
+      "certified_trace_materials": 338,
+      "root": {
+        "width": 4.1272739200288715e-09,
+        "location_loss_bound": 4.127273856013858e-09,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 4.1272739200288715e-09,
+        "location_loss_bound": 4.127273856013858e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P01",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 15,
+      "certified_trace_materials": 149,
+      "root": {
+        "width": 0.6213411892734587,
+        "location_loss_bound": 0.47406357616932127,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.519871239660167e-08,
+        "location_loss_bound": 4.51987113292418e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P02",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 8,
+      "certified_trace_materials": 152,
+      "root": {
+        "width": 1.1324365267480918,
+        "location_loss_bound": 0.723038770029744,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 4.5600949433881794e-08,
+        "location_loss_bound": 4.560094835071027e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P03",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 26,
+      "certified_trace_materials": 0,
+      "root": {
+        "width": 0.025801961798127205,
+        "location_loss_bound": 0.025473330843479913,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 0.025801961798127205,
+        "location_loss_bound": 0.025473330843479913,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P04",
+      "operator": "N3",
+      "selected_material": 240,
+      "queries": 14,
+      "certified_trace_materials": 100,
+      "root": {
+        "width": 1.1292259129869513,
+        "location_loss_bound": 0.7217285963921136,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 5.42616610597523e-08,
+        "location_loss_bound": 5.426165960997764e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P05",
+      "operator": "N3",
+      "selected_material": 369,
+      "queries": 17,
+      "certified_trace_materials": 113,
+      "root": {
+        "width": 0.5398835282678446,
+        "location_loss_bound": 0.4251246344638768,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.04925603030760199,
+        "location_loss_bound": 0.048072109662362195,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P06",
+      "operator": "N3",
+      "selected_material": 369,
+      "queries": 20,
+      "certified_trace_materials": 121,
+      "root": {
+        "width": 0.5622610858551733,
+        "location_loss_bound": 0.43887883944310424,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 6.406238760451578e-08,
+        "location_loss_bound": 6.406238550749066e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P07",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 24,
+      "certified_trace_materials": 127,
+      "root": {
+        "width": 0.5266540619699195,
+        "location_loss_bound": 0.4168786458715371,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.3582420296074288e-09,
+        "location_loss_bound": 1.3582420743674106e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P08",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 30,
+      "certified_trace_materials": 146,
+      "root": {
+        "width": 0.140101399458392,
+        "location_loss_bound": 0.13092968351298517,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.392668970853847e-09,
+        "location_loss_bound": 1.392668980138012e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P09",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 25,
+      "certified_trace_materials": 148,
+      "root": {
+        "width": 0.7131245765579203,
+        "location_loss_bound": 0.5256850958629,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.4738749276855907e-09,
+        "location_loss_bound": 1.4738749110065896e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P10",
+      "operator": "N3",
+      "selected_material": 177,
+      "queries": 31,
+      "certified_trace_materials": 384,
+      "root": {
+        "width": 0.21411932819674953,
+        "location_loss_bound": 0.1934126363199541,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.1211902495983553e-09,
+        "location_loss_bound": 2.1211902234696822e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P11",
+      "operator": "N3",
+      "selected_material": 81,
+      "queries": 32,
+      "certified_trace_materials": 336,
+      "root": {
+        "width": 4.420801214498816e-09,
+        "location_loss_bound": 4.420801169580102e-09,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 4.420801214498816e-09,
+        "location_loss_bound": 4.420801169580102e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N3_P12",
+      "operator": "N3",
+      "selected_material": 129,
+      "queries": 32,
+      "certified_trace_materials": 326,
+      "root": {
+        "width": 3.5613292057034706e-09,
+        "location_loss_bound": 3.561329231516197e-09,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 3.5613292057034706e-09,
+        "location_loss_bound": 3.561329231516197e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P01",
+      "operator": "N4",
+      "selected_material": 177,
+      "queries": 8,
+      "certified_trace_materials": 153,
+      "root": {
+        "width": 1.0727525794537387,
+        "location_loss_bound": 0.6982355732946439,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.134974116928446e-08,
+        "location_loss_bound": 3.134974069229912e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P02",
+      "operator": "N4",
+      "selected_material": 177,
+      "queries": 9,
+      "certified_trace_materials": 89,
+      "root": {
+        "width": 1.213995503009556,
+        "location_loss_bound": 0.7554431870690433,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.007647715310639305,
+        "location_loss_bound": 0.007618582933964557,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P03",
+      "operator": "N4",
+      "selected_material": 177,
+      "queries": 10,
+      "certified_trace_materials": 223,
+      "root": {
+        "width": 0.5944070631105165,
+        "location_loss_bound": 0.458221897066425,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.102930853470913e-08,
+        "location_loss_bound": 3.1029308011909507e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P04",
+      "operator": "N4",
+      "selected_material": 273,
+      "queries": 14,
+      "certified_trace_materials": 76,
+      "root": {
+        "width": 0.8211848122970461,
+        "location_loss_bound": 0.5843881419318728,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.769349262343973e-08,
+        "location_loss_bound": 3.7693491883317165e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P05",
+      "operator": "N4",
+      "selected_material": 321,
+      "queries": 17,
+      "certified_trace_materials": 151,
+      "root": {
+        "width": 0.5434682202123919,
+        "location_loss_bound": 0.42734421912062237,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.776044436757527e-08,
+        "location_loss_bound": 3.776044366077258e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P06",
+      "operator": "N4",
+      "selected_material": 369,
+      "queries": 14,
+      "certified_trace_materials": 138,
+      "root": {
+        "width": 0.8234867040750196,
+        "location_loss_bound": 0.5833119050190787,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.428986956476168e-08,
+        "location_loss_bound": 3.428986894427055e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P07",
+      "operator": "N4",
+      "selected_material": 177,
+      "queries": 24,
+      "certified_trace_materials": 175,
+      "root": {
+        "width": 0.7030151085214691,
+        "location_loss_bound": 0.5201710536542383,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.0526683222164578e-09,
+        "location_loss_bound": 1.0526682858724712e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P08",
+      "operator": "N4",
+      "selected_material": 177,
+      "queries": 32,
+      "certified_trace_materials": 0,
+      "root": {
+        "width": 2.0177597520668805e-09,
+        "location_loss_bound": 2.017759737071856e-09,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 2.0177597520668805e-09,
+        "location_loss_bound": 2.017759737071856e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P09",
+      "operator": "N4",
+      "selected_material": 177,
+      "queries": 29,
+      "certified_trace_materials": 116,
+      "root": {
+        "width": 0.03862510719888499,
+        "location_loss_bound": 0.037893290985665073,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 0.03862510719888499,
+        "location_loss_bound": 0.037893290985665073,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P10",
+      "operator": "N4",
+      "selected_material": 273,
+      "queries": 31,
+      "certified_trace_materials": 167,
+      "root": {
+        "width": 0.6404079970922423,
+        "location_loss_bound": 0.48508260677705395,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.312144366238504e-09,
+        "location_loss_bound": 2.3121443648577156e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P11",
+      "operator": "N4",
+      "selected_material": 369,
+      "queries": 26,
+      "certified_trace_materials": 89,
+      "root": {
+        "width": 0.8846596284323162,
+        "location_loss_bound": 0.6133546015015221,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.4529114066308055e-09,
+        "location_loss_bound": 1.4529114578110125e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N4_P12",
+      "operator": "N4",
+      "selected_material": 129,
+      "queries": 28,
+      "certified_trace_materials": 164,
+      "root": {
+        "width": 0.5820573584972533,
+        "location_loss_bound": 0.4508477370433074,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.7076020851230335e-09,
+        "location_loss_bound": 1.707602059752844e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P01",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 8,
+      "certified_trace_materials": 143,
+      "root": {
+        "width": 0.9978840755172607,
+        "location_loss_bound": 0.6657255920378334,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 5.3330544085358776e-08,
+        "location_loss_bound": 5.3330542648666324e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P02",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 11,
+      "certified_trace_materials": 182,
+      "root": {
+        "width": 0.726134293647256,
+        "location_loss_bound": 0.5327208533632226,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 5.405880315904843e-08,
+        "location_loss_bound": 5.405880165731958e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P03",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 12,
+      "certified_trace_materials": 134,
+      "root": {
+        "width": 0.8279325998532254,
+        "location_loss_bound": 0.585539131941261,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 5.5434732340390434e-08,
+        "location_loss_bound": 5.5434730805714594e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P04",
+      "operator": "N5",
+      "selected_material": 369,
+      "queries": 31,
+      "certified_trace_materials": 347,
+      "root": {
+        "width": 0.18918966743719984,
+        "location_loss_bound": 0.17283990533234783,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 8.966249351153422e-08,
+        "location_loss_bound": 8.966248954411782e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P05",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 17,
+      "certified_trace_materials": 133,
+      "root": {
+        "width": 1.0669115149237234,
+        "location_loss_bound": 0.6957563071070594,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.005507397752605653,
+        "location_loss_bound": 0.005492273684731708,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P06",
+      "operator": "N5",
+      "selected_material": 321,
+      "queries": 29,
+      "certified_trace_materials": 259,
+      "root": {
+        "width": 0.19437382994445393,
+        "location_loss_bound": 0.17715653303190748,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.010790928104356565,
+        "location_loss_bound": 0.010733018488928159,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P07",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 29,
+      "certified_trace_materials": 173,
+      "root": {
+        "width": 0.27501906841797513,
+        "location_loss_bound": 0.24177297872867554,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.6406344369362426e-09,
+        "location_loss_bound": 1.6406344061081768e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P08",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 28,
+      "certified_trace_materials": 181,
+      "root": {
+        "width": 0.10085523365170805,
+        "location_loss_bound": 0.0960135015837349,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.6327534212911157e-09,
+        "location_loss_bound": 1.6327533769455727e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P09",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 25,
+      "certified_trace_materials": 88,
+      "root": {
+        "width": 1.3088259157898636,
+        "location_loss_bound": 0.7911119829810861,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.696244296292942e-09,
+        "location_loss_bound": 1.6962442561663238e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P10",
+      "operator": "N5",
+      "selected_material": 177,
+      "queries": 30,
+      "certified_trace_materials": 144,
+      "root": {
+        "width": 1.09079191055008,
+        "location_loss_bound": 0.7058332894083107,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.217293328872742e-09,
+        "location_loss_bound": 3.2172933206453536e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P11",
+      "operator": "N5",
+      "selected_material": 369,
+      "queries": 32,
+      "certified_trace_materials": 368,
+      "root": {
+        "width": 6.1211413952513044e-09,
+        "location_loss_bound": 6.121141371551175e-09,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 3.5141449440583926e-09,
+        "location_loss_bound": 3.514144975014233e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N5_P12",
+      "operator": "N5",
+      "selected_material": 369,
+      "queries": 31,
+      "certified_trace_materials": 214,
+      "root": {
+        "width": 0.5721024064187348,
+        "location_loss_bound": 0.444851966228904,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.047675075987520965,
+        "location_loss_bound": 0.04656507914423769,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P01",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 18,
+      "certified_trace_materials": 0,
+      "root": {
+        "width": 0.04718826147514282,
+        "location_loss_bound": 0.04610055886227127,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 0.04718826147514282,
+        "location_loss_bound": 0.04610055886227127,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P02",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 8,
+      "certified_trace_materials": 240,
+      "root": {
+        "width": 0.3602523968219497,
+        "location_loss_bound": 0.3052659938462726,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.5877208422814096e-08,
+        "location_loss_bound": 2.5877208043034727e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P03",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 12,
+      "certified_trace_materials": 134,
+      "root": {
+        "width": 0.3517365612915351,
+        "location_loss_bound": 0.2991292197272021,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.5481574153005192e-08,
+        "location_loss_bound": 2.5481573850960615e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P04",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 11,
+      "certified_trace_materials": 124,
+      "root": {
+        "width": 0.5218599954503945,
+        "location_loss_bound": 0.4138691254802924,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.9456631298304654e-08,
+        "location_loss_bound": 3.945663051840853e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P05",
+      "operator": "N6",
+      "selected_material": 273,
+      "queries": 9,
+      "certified_trace_materials": 15,
+      "root": {
+        "width": 0.7198850877719962,
+        "location_loss_bound": 0.5293496339300809,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.043557191464795385,
+        "location_loss_bound": 0.04262879614695214,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P06",
+      "operator": "N6",
+      "selected_material": 81,
+      "queries": 11,
+      "certified_trace_materials": 61,
+      "root": {
+        "width": 0.4856477670948461,
+        "location_loss_bound": 0.3907615338938044,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 3.624257772277555e-08,
+        "location_loss_bound": 3.624257705059364e-08,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P07",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 18,
+      "certified_trace_materials": 93,
+      "root": {
+        "width": 0.7327227339088409,
+        "location_loss_bound": 0.5362583805644758,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.3009002578585459e-09,
+        "location_loss_bound": 1.3009002763908484e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P08",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 30,
+      "certified_trace_materials": 0,
+      "root": {
+        "width": 0.05060382972453876,
+        "location_loss_bound": 0.04935505239092086,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 0.05060382972453876,
+        "location_loss_bound": 0.04935505239092086,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P09",
+      "operator": "N6",
+      "selected_material": 177,
+      "queries": 32,
+      "certified_trace_materials": 0,
+      "root": {
+        "width": 2.3219514766079976e-09,
+        "location_loss_bound": 2.321951519945742e-09,
+        "accepted": true
+      },
+      "hybrid": {
+        "width": 2.3219514766079976e-09,
+        "location_loss_bound": 2.321951519945742e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P10",
+      "operator": "N6",
+      "selected_material": 129,
+      "queries": 28,
+      "certified_trace_materials": 165,
+      "root": {
+        "width": 0.265037728097195,
+        "location_loss_bound": 0.23402500082843825,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 1.9681393319978462e-09,
+        "location_loss_bound": 1.9681393181869566e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P11",
+      "operator": "N6",
+      "selected_material": 81,
+      "queries": 22,
+      "certified_trace_materials": 116,
+      "root": {
+        "width": 0.5688873481977073,
+        "location_loss_bound": 0.4429056405270788,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 2.3116234797666206e-09,
+        "location_loss_bound": 2.3116234482145614e-09,
+        "accepted": true
+      }
+    },
+    {
+      "path_id": "N6_P12",
+      "operator": "N6",
+      "selected_material": 273,
+      "queries": 19,
+      "certified_trace_materials": 72,
+      "root": {
+        "width": 0.5438577856589286,
+        "location_loss_bound": 0.42758505504902244,
+        "accepted": false
+      },
+      "hybrid": {
+        "width": 0.049229829069508325,
+        "location_loss_bound": 0.04804715251667213,
+        "accepted": true
+      }
+    }
+  ]
+}

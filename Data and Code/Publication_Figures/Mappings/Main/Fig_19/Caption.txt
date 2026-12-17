@@ -1,0 +1,1 @@
+Fig. 19 Fifth-power certification of 72 paths using the root interval alone (global) or with local bounds (hybrid). Width and loss limits are 10 % and 5 %. (a) Paths certified at each budget. (b) Queries saved to first acceptance. (c) Totals per operator over 12 paths. Panels (a) to (c) fix the goal-aware order. (d) Totals at first acceptance for three fixed orders.

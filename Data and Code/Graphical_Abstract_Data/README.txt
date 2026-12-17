@@ -19,3 +19,10 @@ For a standalone extraction of Data and Code, replace a note prefix
 remain in Publication_Figures/data/certificate/local_interval_example.json and
 Code_and_Data/reference_data/engineering/contact/results/mesh_controller_retention.csv.
 The local source JSON files supply the plotted values without external links.
+
+Panel (d) uses the same 95 physical observation sites on both meshes.
+The numbers in parentheses indicate the element counts of the mesh
+used to select each site. Site 85 is selected on the 96 by 12 mesh
+and site 86 on the 32 by 4 mesh. Both bars show fifth-power demand
+evaluated on the 96 by 12 mesh, divided by its maximum. The peak
+difference also uses this mesh as its denominator.

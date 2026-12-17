@@ -67,3 +67,10 @@ Code_and_Data/models/continuum contains build_bridge.py and prepare_control.py f
 Section S9
 Code_and_Data/models/engineering/models contains the raw and contact studies. The matching subdirectories in Code_and_Data/reference_data/engineering contain operator arrays, material locations, history and policy outputs and mesh responses. The contact study uses policy_metrics.csv for the 54 combinations, ablation_metrics.csv for the predictor comparison and mesh_controller_retention.csv for the finest-mesh demand retained at each selected material. The timing instructions in Code_and_Data/README.txt distinguish one-time setup, linear correction, nonlinear queries and repeated certification.
 
+Sections S10 and S11
+
+The Budgets and Exchange calculations in Extensions provide Table S20 and
+Figures 19 and 20. Mesh provides the common-site demands for Figure S11.
+Scale provides the matched timings in Table S21 and Figure S12. The
+data dictionary in each folder specifies the comparison unit. The same
+loads recur across budgets, policies, transfer tests and spatial refinements.

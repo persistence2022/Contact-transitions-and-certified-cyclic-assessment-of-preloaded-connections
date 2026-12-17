@@ -5,7 +5,7 @@ if nargin<2,group='all';end
 spec=jsondecode(fileread(fullfile(here,'Dependencies.json')));
 for k=1:numel(spec.input_files),assert(isfile(fullfile(here,spec.input_files{k})),spec.input_files{k});end
 for k=1:numel(spec.source_files),assert(isfile(fullfile(here,spec.source_files{k})),spec.source_files{k});end
-assert(ismember(group,{'all','certificate','mechanism','parameter','decision','engineering','continuum','check'}),'Unknown group');
+assert(ismember(group,{'all','certificate','mechanism','parameter','decision','engineering','continuum','assessment','check'}),'Unknown group');
 if strcmp(group,'check'),fprintf('All plotting inputs and source files are present.\n');return;end
 assert(~isfolder(outputRoot),'Choose a new output directory to preserve existing figures.');
 mkdir(outputRoot);previousPath=path;previousThreads=maxNumCompThreads;
@@ -55,6 +55,10 @@ if ismember(group,{'all','engineering'})
     end
     for k=1:numel(inputs),copyfile(fullfile(data,inputs{k}),fullfile(dest,'results',inputs{k}));end
     reset(groot);plot_engineering_figures(dest);
+end
+if ismember(group,{'all','assessment'})
+    addpath(fullfile(here,'..','Extensions'));
+    plot_assessment(fullfile(outputRoot,'assessment'),"all");
 end
 end
 function restore_environment(previousPath,previousThreads)

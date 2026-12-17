@@ -221,7 +221,20 @@
     "data/parameter/figures/periodic_comparison_data.json",
     "data/parameter/figures/phase_maps_data.json",
     "data/methodology/methodology_data.json",
-    "data/methodology/event_curve_data.json"
+    "data/methodology/event_curve_data.json",
+    "../Extensions/Budgets/Fixed_budgets.csv",
+    "../Extensions/Budgets/Budget_details.csv",
+    "../Extensions/Budgets/By_operator.csv",
+    "../Extensions/Exchange/Derived/Exchange_cases.csv",
+    "../Extensions/Mesh/Mesh_Summary.csv",
+    "../Extensions/Scale/Summary.csv",
+    "../Extensions/Scale/Combined.csv",
+    "../Extensions/Scale/results/Timing.csv",
+    "../Extensions/Scale/path_B/Timing.csv",
+    "../Extensions/Scale/path_C/Timing.csv",
+    "../Extensions/Scale/results/Trajectory.csv",
+    "../Extensions/Scale/path_B/Trajectory.csv",
+    "../Extensions/Scale/path_C/Trajectory.csv"
   ],
   "source_files": [
     "../Code_and_Data/models/engineering/models/contact/Scientific_Colour_Maps_License.txt",
@@ -306,7 +319,8 @@
     "source/parameter/publication_pdf_canvas.py",
     "source/parameter/publication_supplement_layout.m",
     "source/parameter/publication_visual_standard.m",
-    "source/parameter/vik_RGB.txt"
+    "source/parameter/vik_RGB.txt",
+    "../Extensions/plot_assessment.m"
   ],
   "figures": [
     {
@@ -661,6 +675,46 @@
       ]
     },
     {
+      "number": "19",
+      "id": "Figure_19",
+      "bookmark": "FigExtra19",
+      "folder": "../../Figures/Main/Fig_19",
+      "plotting_group": "assessment",
+      "plotting_source": "../Extensions/plot_assessment.m",
+      "generated_stem": "assessment/Figure_19",
+      "shared_input_directory": "../Extensions/Budgets",
+      "caption_file": "Mappings/Main/Fig_19/Caption.txt",
+      "native_source": "../../Figures/Main/Fig_19/Figure_19.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_19/Figure_19.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_19/Figure_19.pdf"
+        }
+      ]
+    },
+    {
+      "number": "20",
+      "id": "Figure_20",
+      "bookmark": "FigExtra20",
+      "folder": "../../Figures/Main/Fig_20",
+      "plotting_group": "assessment",
+      "plotting_source": "../Extensions/plot_assessment.m",
+      "generated_stem": "assessment/Figure_20",
+      "shared_input_directory": "../Extensions/Exchange/Derived",
+      "caption_file": "Mappings/Main/Fig_20/Caption.txt",
+      "native_source": "../../Figures/Main/Fig_20/Figure_20.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Main/Fig_20/Figure_20.fig"
+        },
+        {
+          "path": "../../Figures/Main/Fig_20/Figure_20.pdf"
+        }
+      ]
+    },
+    {
       "number": "S1",
       "id": "F_EVENT_HIERARCHY",
       "folder": "../../Figures/Supplementary/Fig_S1",
@@ -853,6 +907,46 @@
         },
         {
           "path": "../../Figures/Supplementary/Fig_S10/S_FE_COST_TOLERANCE.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S11",
+      "id": "Figure_S11",
+      "bookmark": "FigExtraS11",
+      "folder": "../../Figures/Supplementary/Fig_S11",
+      "plotting_group": "assessment",
+      "plotting_source": "../Extensions/plot_assessment.m",
+      "generated_stem": "assessment/Figure_S11",
+      "shared_input_directory": "../Extensions/Mesh",
+      "caption_file": "Mappings/Supplementary/Fig_S11/Caption.txt",
+      "native_source": "../../Figures/Supplementary/Fig_S11/Figure_S11.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S11/Figure_S11.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S11/Figure_S11.pdf"
+        }
+      ]
+    },
+    {
+      "number": "S12",
+      "id": "Figure_S12",
+      "bookmark": "FigExtraS12",
+      "folder": "../../Figures/Supplementary/Fig_S12",
+      "plotting_group": "assessment",
+      "plotting_source": "../Extensions/plot_assessment.m",
+      "generated_stem": "assessment/Figure_S12",
+      "shared_input_directory": "../Extensions/Scale",
+      "caption_file": "Mappings/Supplementary/Fig_S12/Caption.txt",
+      "native_source": "../../Figures/Supplementary/Fig_S12/Figure_S12.fig",
+      "assets": [
+        {
+          "path": "../../Figures/Supplementary/Fig_S12/Figure_S12.fig"
+        },
+        {
+          "path": "../../Figures/Supplementary/Fig_S12/Figure_S12.pdf"
         }
       ]
     }

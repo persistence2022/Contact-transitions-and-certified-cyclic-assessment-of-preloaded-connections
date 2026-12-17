@@ -44,3 +44,19 @@ to a separate working directory before running the unified entry. MATLAB
 requires Signal Processing Toolbox. Python analysis uses NumPy and pandas,
 and PDF output uses pypdf. New two-plate solutions and field extraction need
 Abaqus/Standard 2025. The commercial programs are installed separately.
+
+Peak uncertainty, site exchange and spatial recovery
+
+From this directory in MATLAB R2024b, use run_assessment('verify') to
+check the supplied comparisons. For a fresh directory of vector and editable
+figures use out = run_assessment('figures'). Use a new output path for
+out = run_assessment('recompute',outputPath) to repeat the complete
+budget, exchange, mesh and strip calculations and generate the four figures.
+run_assessment('scale',outputPath) runs only the pilot and timed strip study.
+These commands complement Code_and_Data/run_research.m for the base models.
+Use the Signal Processing Toolbox and Python with NumPy and pandas.
+Set RESEARCH_PYTHON to the Python executable if it is not on PATH.
+The mesh and budget analyses were tested with Python 3.12, NumPy 2.3.5
+and pandas. Use python -m pip install numpy pandas in a Python environment.
+Keep the supplied directory structure. Read Extensions/README.txt for
+input locations, output definitions and timing conventions.
